@@ -38,6 +38,15 @@
         ],
         "createdAt": "2026-12-03T09:17:37.943Z",
         "reason": "Comp-specified: only the single word Drop is italic red; the headline is roman bold. Approved comp supplied by the user"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T09:58:59.534Z",
+        "reason": "User confirmed: explicitly asked for the strip under the hero to be a scrolling ticker. Mitigated: pauses on hover, static for prefers-reduced-motion, duplicate set aria-hidden"
       }
     ]
   }
