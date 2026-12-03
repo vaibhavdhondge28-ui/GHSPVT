@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T08:51:53.702Z",
+        "reason": "Ivory White #F8F8F0 is the page background pinned by the user in the brief"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T08:51:53.862Z",
+        "reason": "False positives on announce, search-bar and featured wrappers: text is inset by an inner .wrap and block padding; checked in screenshots"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T09:16:57.839Z",
+        "reason": "False positive: shadows are low-alpha neutral-green elevation shadows on light surfaces; the only dark area is the footer, which has none"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-03T09:17:37.943Z",
+        "reason": "Comp-specified: only the single word Drop is italic red; the headline is roman bold. Approved comp supplied by the user"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "aab-e-hayat-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aab-e-Hayat homepage (static HTML/CSS/JS)",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
