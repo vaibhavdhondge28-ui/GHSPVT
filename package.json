@@ -4,7 +4,6 @@
   "private": true,
   "description": "Aab-e-Hayat homepage (static HTML/CSS/JS)",
   "scripts": {
-    "dev": "node server.js",
-    "start": "node server.js"
+    "dev": "node scripts/dev-server.js"
   }
 }
