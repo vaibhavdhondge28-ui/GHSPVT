@@ -1,17 +1,11 @@
 (function () {
   'use strict';
 
-  var header = document.querySelector('.site-header');
   var nav = document.getElementById('site-nav');
   var menuToggle = document.getElementById('menu-toggle');
   var searchToggle = document.getElementById('search-toggle');
   var searchBar = document.getElementById('search-bar');
   var isMobile = function () { return window.matchMedia('(max-width: 960px)').matches; };
-
-  /* Sticky header shadow */
-  function onScroll() { header.classList.toggle('is-stuck', window.scrollY > 8); }
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
 
   /* Dropdowns */
   var menuItems = Array.prototype.slice.call(document.querySelectorAll('.nav-item.has-menu'));
@@ -84,6 +78,7 @@
   document.getElementById('price-now').textContent = fmt.format(unit);
   document.getElementById('price-was').textContent = fmt.format(mrp);
   var off = Math.round((1 - unit / mrp) * 100);
+  document.getElementById('pack-price').textContent = fmt.format(unit);
   var offEl = document.getElementById('price-off');
   offEl.textContent = off + '% OFF';
   offEl.hidden = !(off > 0);
@@ -98,8 +93,6 @@
     qtyEl.textContent = qty;
     minus.disabled = qty <= 1;
     plus.disabled = qty >= MAX;
-    minus.style.opacity = minus.disabled ? .4 : 1;
-    plus.style.opacity = plus.disabled ? .4 : 1;
   }
   minus.addEventListener('click', function () { if (qty > 1) { qty--; renderQty(); } });
   plus.addEventListener('click', function () { if (qty < MAX) { qty++; renderQty(); } });
@@ -116,13 +109,32 @@
     bag.setAttribute('aria-label', 'Shopping bag, ' + cart + (cart === 1 ? ' item' : ' items'));
   }
   renderCart();
-  document.getElementById('add-cart').addEventListener('click', function () {
+  function addToCart() {
     cart += qty;
     try { localStorage.setItem('aab-cart', cart); } catch (e) {}
     renderCart();
     status.textContent = qty + ' × Aab-e-Hayat Juice 500 ML added — ' + fmt.format(unit * qty) + '.';
     qty = 1; renderQty();
+  }
+  document.getElementById('add-cart').addEventListener('click', addToCart);
+  document.getElementById('buy-now').addEventListener('click', function () {
+    addToCart();
+    status.textContent += ' Checkout is not connected in this demo.';
   });
+
+  /* Announcement carousel */
+  var slides = Array.prototype.slice.call(document.querySelectorAll('.ann-track p'));
+  var cur = 0, timer = null;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function show(n) {
+    slides[cur].classList.remove('is-active');
+    cur = (n + slides.length) % slides.length;
+    slides[cur].classList.add('is-active');
+  }
+  function play() { if (!reduce) { clearInterval(timer); timer = setInterval(function () { show(cur + 1); }, 4500); } }
+  document.getElementById('ann-prev').addEventListener('click', function () { show(cur - 1); play(); });
+  document.getElementById('ann-next').addEventListener('click', function () { show(cur + 1); play(); });
+  play();
 
   /* Scroll reveal (content is visible by default; only enhances when JS runs) */
   var items = document.querySelectorAll('.reveal');
