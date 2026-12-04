@@ -106,38 +106,87 @@
 
 <main id="main">
 
-  <!-- Hero banner: three panels -->
-  <section class="hero" aria-label="Aab-e-Hayat Juice">
-    <div class="hp hp-a" aria-hidden="true"><img src="assets/img/hero-herbs.jpg" width="420" height="720" alt=""></div>
-
-    <div class="hp hp-b">
-      <div class="hero-scene">
-        <img class="scene-bg" src="assets/img/hero-bg.jpg" width="1280" height="720" alt="">
-        <span class="scene-shadow" aria-hidden="true"></span>
-        <img class="scene-product" src="assets/img/product-cutout.png" width="866" height="1296" alt="Aab-e-Hayat Juice 500 ML bottle and carton">
-      </div>
-      <div class="hero-copy">
-        <p class="tag">Global Herbal Science</p>
-        <h1>Nature&rsquo;s Goodness in Every Drop</h1>
-        <p class="sub">Discover Aab-e-Hayat &ndash; a thoughtfully crafted blend featuring 65+ super ingredients.</p>
-        <div class="hero-cta">
-          <a class="btn btn-teal" href="#product">Explore Aab-e-Hayat</a>
-          <a class="btn btn-outline" href="#ingredients">Discover Ingredients</a>
+    <!-- Hero slider -->
+  <div class="slider" id="hero-slider" role="region" aria-roledescription="carousel" aria-label="Featured banners">
+    <div class="track" id="slider-track">
+      <section class="slide hero is-active" aria-roledescription="slide" aria-label="1 of 5">
+      <div class="hp hp-a" aria-hidden="true"><img src="assets/img/hero-herbs.jpg" width="420" height="720" alt=""></div>
+  
+      <div class="hp hp-b">
+        <div class="hero-scene">
+          <img class="scene-bg" src="assets/img/hero-bg.jpg" width="1280" height="720" alt="">
+          <span class="scene-shadow" aria-hidden="true"></span>
+          <img class="scene-product" src="assets/img/product-cutout.png" width="866" height="1296" alt="Aab-e-Hayat Juice 500 ML bottle and carton">
+        </div>
+        <div class="hero-copy">
+          <p class="tag">Global Herbal Science</p>
+          <h1>Nature&rsquo;s Goodness in Every Drop</h1>
+          <p class="sub">Discover Aab-e-Hayat &ndash; a thoughtfully crafted blend featuring 65+ super ingredients.</p>
+          <div class="hero-cta">
+            <a class="btn btn-teal" href="#product">Explore Aab-e-Hayat</a>
+            <a class="btn btn-outline" href="#ingredients">Discover Ingredients</a>
+          </div>
         </div>
       </div>
-    </div>
+  
+      <div class="hp hp-c" id="highlights">
+        <h2>65+ Super Ingredients</h2>
+        <p>As stated on the product label</p>
+        <ul class="badges">
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-herb"/></svg></span>Super<br>Herbs</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-berry"/></svg></span>Super<br>Berries</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg></span>Organic<br>Blend</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-sugar"/></svg></span>Sugar<br>Free</li>
+        </ul>
+      </div>
+    </section>
 
-    <div class="hp hp-c" id="highlights">
-      <h2>65+ Super Ingredients</h2>
-      <p>As stated on the product label</p>
-      <ul class="badges">
-        <li><span><svg class="ico" aria-hidden="true"><use href="#i-herb"/></svg></span>Super<br>Herbs</li>
-        <li><span><svg class="ico" aria-hidden="true"><use href="#i-berry"/></svg></span>Super<br>Berries</li>
-        <li><span><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg></span>Organic<br>Blend</li>
-        <li><span><svg class="ico" aria-hidden="true"><use href="#i-sugar"/></svg></span>Sugar<br>Free</li>
-      </ul>
+    <section class="slide sx sx-light" aria-roledescription="slide" aria-label="2 of 5">
+      <img class="bg" src="assets/img/slab-berries.jpg" width="1280" height="720" alt="" loading="lazy">
+      <div class="sx-copy">
+        <h2 class="a2">65+ Super Ingredients in One Juice</h2>
+        <p class="sub a3">Super herbs and super berries, thoughtfully combined in a 500 ML bottle.</p>
+        <div class="hero-cta a4"><a class="btn btn-teal" href="#product">Shop Aab-e-Hayat</a><a class="btn btn-outline" href="#ingredients">See Ingredients</a></div>
+      </div>
+      <img class="sx-prod sx-prod-slab" src="assets/img/product-cutout.png" width="866" height="1296" alt="Aab-e-Hayat Juice 500 ML bottle and carton" loading="lazy">
+    </section>
+
+    <section class="slide sx sx-light" aria-roledescription="slide" aria-label="3 of 5">
+      <img class="bg" src="assets/img/garden.jpg" width="1280" height="720" alt="" loading="lazy">
+      <div class="sx-copy">
+        <h2 class="a2">Nature&rsquo;s Finest, Bottled</h2>
+        <p class="sub a3">Giloy, Amla, Aloe Vera, Tulsi, Moringa, Spirulina and more.</p>
+        <div class="hero-cta a4"><a class="btn btn-teal" href="#ingredients">Discover Ingredients</a></div>
+      </div>
+    </section>
+
+    <section class="slide sx sx-dark sx-mortar" aria-roledescription="slide" aria-label="4 of 5">
+      <img class="bg" src="assets/img/mortar.jpg" width="896" height="1120" alt="" loading="lazy">
+      <div class="sx-copy">
+        <h2 class="a2">Rooted in Nature, Inspired by Wellness</h2>
+        <p class="sub a3">Thoughtfully combined, sugar free, made by Global Herbal Science.</p>
+        <div class="hero-cta a4"><a class="btn btn-light-pill" href="#about">About Us</a></div>
+      </div>
+    </section>
+
+    <section class="slide sx sx-dark sx-glow" aria-roledescription="slide" aria-label="5 of 5">
+      <div class="sx-copy">
+        <h2 class="a2">Organic Blend. Sugar Free.</h2>
+        <ul class="badges sx-badges a3">
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-herb"/></svg></span>Super<br>Herbs</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-berry"/></svg></span>Super<br>Berries</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-drop"/></svg></span>Organic<br>Blend</li>
+          <li><span><svg class="ico" aria-hidden="true"><use href="#i-sugar"/></svg></span>Sugar<br>Free</li>
+        </ul>
+        <div class="hero-cta a4"><a class="btn btn-light-pill" href="#product">Buy Aab-e-Hayat</a></div>
+      </div>
+      <img class="sx-prod sx-prod-glow" src="assets/img/product-cutout.png" width="866" height="1296" alt="Aab-e-Hayat Juice 500 ML bottle and carton" loading="lazy">
+    </section>
     </div>
-  </section>
+    <button class="s-arrow s-prev" type="button" id="s-prev" aria-label="Previous banner"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg></button>
+    <button class="s-arrow s-next" type="button" id="s-next" aria-label="Next banner"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button>
+    <div class="s-dots" id="s-dots" role="group" aria-label="Choose banner"></div>
+  </div>
 
   <!-- Product -->
   <section class="pdp" id="product" aria-labelledby="pdp-title">
@@ -222,10 +271,10 @@
       </div>
 
       <!-- Edit the demo prices here: data-price (offer) and data-mrp (original), in rupees -->
-      <div class="price" id="price" data-price="499" data-mrp="599">
-        <span class="price-now" id="price-now">&#8377; 499</span>
-        <s class="price-was" id="price-was">&#8377; 599</s>
-        <span class="price-off" id="price-off">17% OFF</span>
+      <div class="price" id="price" data-price="1499" data-mrp="2000">
+        <span class="price-now" id="price-now">&#8377; 1,499</span>
+        <s class="price-was" id="price-was">&#8377; 2,000</s>
+        <span class="price-off" id="price-off">25% OFF</span>
         <span class="price-note">Demo pricing &mdash; placeholder values.</span>
       </div>
 
@@ -235,7 +284,7 @@
           <span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>
           <p class="pack-name">Aab-e-Hayat Juice</p>
           <img src="assets/img/product-cutout.png" width="866" height="1296" alt="" loading="lazy">
-          <p class="pack-price" id="pack-price">&#8377; 499</p>
+          <p class="pack-price" id="pack-price">&#8377; 1,499</p>
           <p class="pack-tag">500 ML Bottle</p>
         </div>
       </div>
